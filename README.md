@@ -1,12 +1,6 @@
 #👩‍💻 Rafaella Oliveira
+Mᴇ ᴄʜᴀᴍᴏ Rᴀғᴀᴇʟʟᴀ Oʟɪᴠᴇɪʀᴀ, ᴛᴇɴʜᴏ 20 ᴀɴᴏs sᴏᴜ Mᴀɴᴀᴜᴀʀᴀ.
+ Cᴏɴᴄʟᴜɪ́ ᴍᴇᴜ Eɴsɪɴᴏ Mᴇᴅɪᴏ ɴᴀ Esᴄᴏʟᴀ Esᴛᴀᴅᴜᴀʟ Dᴏʀᴠᴀʟ Pᴏʀᴛᴏ, ᴄᴏᴍ ᴏ ᴄᴜʀsᴏ ᴛᴇᴄɴɪᴄᴏ ᴅᴇ Iɴғᴏʀᴍᴀᴛɪᴄᴀ. 
 
- **Desenvolvedora front-end**
 
-  Me chamo Rafaella Oliveira, tenho 20 anos sou Manauara.
- 
-  Concluí meu Ensino Medio na Escola Estadual Dorval Porto, com o curso tecnico de Informatica.
- 
-  
-  - 📫 How to reach me: rafaelao976oliveira@gmail.com
-- 😄 Pronouns;she/me
-  
+📫 Hᴏᴡ ᴛᴏ ʀᴇᴀᴄʜ ᴍᴇ: ʀᴀғᴀᴇʟᴀᴏ976ᴏʟɪᴠᴇɪʀᴀ@ɢᴍᴀɪʟ.ᴄᴏᴍ 😄 Pʀᴏɴᴏᴜɴs;sʜᴇ/ᴍᴇ 
